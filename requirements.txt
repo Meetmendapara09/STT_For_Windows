@@ -1,0 +1,19 @@
+# Speech-to-Text Tool Dependencies
+# Minimal requirements that work without Rust compilation
+
+# Core audio processing
+sounddevice
+numpy
+
+# Speech recognition (uses Google API - works immediately)
+SpeechRecognition
+
+# GUI and system integration
+pystray
+Pillow
+keyboard
+pyperclip
+
+# Optional: For local Whisper (if you want offline mode)
+# Uncomment below and run: pip install openai-whisper
+# openai-whisper
